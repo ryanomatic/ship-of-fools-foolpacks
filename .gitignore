@@ -1,0 +1,13 @@
+# Never commit anything taken out of the game, saves, or downloaded tools
+/ref/
+/dev/
+/bin/
+/dotnet/
+/downloads/
+/venv/
+/previews/
+__pycache__/
+*.pyc
+save.bin
+debug.txt
+debug_*.png

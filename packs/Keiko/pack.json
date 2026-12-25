@@ -1,0 +1,157 @@
+{
+ "name": "Keiko",
+ "author": "R",
+ "version": "0.1.0",
+ "ships": [
+  {
+   "id": "TabbyCat",
+   "name": "The Tabby Cat",
+   "basedOn": "Cargo",
+
+   "startingAmmo": "CatFood",
+   "foamFrom": -14.5,
+   "hide": [
+    "finA",
+    "finB"
+   ],
+   "picture": "ship/menu_ship.png",
+   "plateColor": "#ece2cf",
+   "hull": {
+    "scale": 1,
+    "outline": 2,
+    "overlay": "ship/hull.png",
+    "erase": [
+     [
+      0,
+      3160,
+      600,
+      560
+     ],
+     [
+      560,
+      3690,
+      540,
+      400
+     ],
+     [
+      1300,
+      3345,
+      380,
+      470
+     ]
+    ]
+   },
+   "parts": [
+    {
+     "image": "ship/tail.png",
+     "x": -16.8,
+     "y": 6.27,
+     "z": 1,
+     "w": 9.07,
+     "h": 12.56,
+     "wag": 4,
+     "wagSpeed": 1.2,
+     "pivotX": 4.3,
+     "pivotY": -4.7
+    },
+    {
+     "image": "ship/leg_back.png",
+     "x": -8.08,
+     "y": 4.47,
+     "z": -8.4,
+     "w": 6.98,
+     "h": 9.06
+    },
+    {
+     "image": "ship/paw_far.png",
+     "x": 20.5,
+     "y": 3.74,
+     "z": -2,
+     "w": 5.09,
+     "h": 7.48
+    },
+    {
+     "image": "ship/bowtie.png",
+     "x": 18.31,
+     "y": 5.99,
+     "z": -7.4,
+     "w": 4.42,
+     "h": 3.75
+    },
+    {
+     "image": "ship/paw_near.png",
+     "x": 14.71,
+     "y": 4.4,
+     "z": -8.6,
+     "w": 12.09,
+     "h": 8.78
+    }
+   ],
+   "description": "Striped, stubborn and always fed. Six storage spots and a hold full of cat food."
+  }
+ ],
+ "ammo": [
+  {
+   "id": "CatFood",
+   "name": "Cat Food",
+   "basedOn": "Scrap",
+   "image": "ship/can.png",
+   "box": "ship/can_box.png",
+   "magazine": "ammo/can_mag.png",
+   "explosion": "Regular",
+   "explosionSize": "Medium",
+   "burst": "ship/can_explosion.png",
+   "windowColor": "#E0483C",
+   "description": "Cans of tuna that explode on impact. Dinner is served."
+  }
+ ],
+ "trinkets": [
+  {
+   "id": "PawBlast",
+   "name": "Paw Blast",
+   "image": "gear/paw_blast.png",
+   "stat": "paddleProjectile",
+   "add": 1,
+   "description": "Every swipe sends out a blast."
+  }
+ ],
+ "companions": [
+  {
+   "id": "RoamingKeiko",
+   "name": "Roaming Keiko",
+   "ship": "TabbyCat",
+   "sheet": "companion/sheet.png",
+   "anims": "companion/anims.json",
+   "width": 3.2,
+   "speed": 2.6,
+   "runSpeed": 8,
+   "leapRange": 4.5,
+   "damage": 1.5
+  }
+ ],
+ "characters": [
+  {
+   "id": "Keiko",
+   "name": "Keiko",
+   "startingTrinket": "PawBlast",
+   "weapon": {
+    "image": "gear/paw.png",
+    "swing": [
+     "gear/swing1.png",
+     "gear/swing2.png",
+     "gear/swing3.png",
+     "gear/swing4.png"
+    ],
+    "width": 2.0,
+    "y0": 0,
+    "y1": 5.6
+   },
+   "basedOn": "Axolotl",
+   "recipe": "character/recipe.json",
+   "portrait": "character/portrait.png",
+   "silhouette": "character/silhouette.png",
+   "dialoguePortrait": "character/portrait.png",
+   "description": "A sleepy-eyed tabby who would rather be in the cupboard. Fierce when dinner is at stake."
+  }
+ ]
+}

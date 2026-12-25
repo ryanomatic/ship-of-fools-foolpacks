@@ -1,0 +1,18 @@
+{
+  // Smallest useful pack: no art at all. Copy this folder to packs\YourName, rename things, then add pictures one at a time.
+  "name": "MinimalPack",
+  "author": "you",
+  "version": "0.1.0",
+  "characters": [
+    { "id": "Copycat", "name": "Copycat", "description": "Looks like the original. Hits harder.", "basedOn": "Axolotl", "startingTrinket": "BigPaddle" }
+  ],
+  "trinkets": [
+    { "id": "BigPaddle", "name": "Big Paddle", "description": "Your paddle hits harder.", "stat": "paddleDamageBonus", "add": 1 }
+  ],
+  "ships": [
+    { "id": "SpareShip", "name": "The Spare", "description": "Six storage spots and exploding scrap.", "basedOn": "Cargo", "startingAmmo": "BoomScrap" }
+  ],
+  "ammo": [
+    { "id": "BoomScrap", "name": "Boom Scrap", "description": "Scrap that explodes on impact.", "basedOn": "Scrap", "explosion": "Regular", "explosionSize": "Medium" }
+  ]
+}
