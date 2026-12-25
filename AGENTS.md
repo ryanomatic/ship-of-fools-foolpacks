@@ -40,7 +40,7 @@ Work in PowerShell. `<game>` is the folder that holds `ShipOfFools.exe`. The scr
 3. **Install BepInEx 6.** Get the file named `BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.<build>+<commit>.zip` from <https://builds.bepinex.dev/projects/bepinex_be> (about 40 MB). Build 794 is the tested one. Unzip it into `<game>`, so that `winhttp.dll`, `doorstop_config.ini`, `dotnet\` and `BepInEx\` sit next to `ShipOfFools.exe`.
 4. **Start the game once and wait for the main menu.** The first start takes some minutes, needs the internet, and may look frozen: BepInEx is generating `BepInEx\interop`. Then close the game. Check that `<game>\BepInEx\interop\Core.dll` exists.
 5. **Put the mod in**, one of two ways:
-   - *Ready-made*: if this repository has a release, download its zip and unzip it into `<game>\BepInEx\plugins`. You should end up with `plugins\FoolPacks\FoolPacks.dll` and `plugins\FoolPacks\packs\Keiko\pack.json`.
+   - *Ready-made*: download [`download/FoolPacks-Keiko-0.1.0.zip`](https://github.com/ryanomatic/ship-of-fools-foolpacks/raw/main/download/FoolPacks-Keiko-0.1.0.zip) (about 8 MB) and unzip it into `<game>\BepInEx\plugins`. You should end up with `plugins\FoolPacks\FoolPacks.dll` and `plugins\FoolPacks\packs\Keiko\pack.json`.
    - *From source*: needs a .NET SDK, version 8 or newer (only the compiler is used). Then run:
      ```powershell
      powershell -ExecutionPolicy Bypass -File .\build.ps1
@@ -75,6 +75,7 @@ AGENTS.md            this guide
 build.ps1            compiles src\<name> to bin\<name>.dll against the player's own game
 install.ps1          copies the loader and the packs into the game
 uninstall.ps1        takes them out again
+download\            the ready-made mod as a zip, loader and Keiko pack together
 src\FoolPacks\       the loader (the framework)
   Plugin.cs            start-up, reads pack.json, all pack.json classes
   Characters.cs        new characters, pinned parts, localized texts

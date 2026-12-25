@@ -25,6 +25,12 @@ Or, to put your own pet, friend or terrible idea in the game:
 
 [AGENTS.md](AGENTS.md) has everything the agent needs: how to install, every setting in a pack, sizes and coordinates for the art, how to test, and the traps we already fell into. It is readable for humans too, and sections 1 and 2 are the manual install steps.
 
+## Installing it yourself
+
+1. Install BepInEx 6 for IL2CPP games (tested with build 794) in the Ship of Fools folder, start the game once, and close it. [AGENTS.md](AGENTS.md), section 2, has the link and the details.
+2. [Download the ready-to-install mod](https://github.com/ryanomatic/ship-of-fools-foolpacks/raw/main/download/FoolPacks-Keiko-0.1.0.zip) (about 8 MB) and unzip it into `BepInEx\plugins`, so that you have `BepInEx\plugins\FoolPacks\FoolPacks.dll`.
+3. Start the game.
+
 ## Good to know
 
 - Made for the Windows Steam version, tested on v1.5.4 with BepInEx 6 (IL2CPP) build 794.
